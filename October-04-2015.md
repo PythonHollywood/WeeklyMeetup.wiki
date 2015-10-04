@@ -22,9 +22,9 @@ Ask Daniel for help with his text generator, linked above. This is a not-at-all 
 
 ## D. A Twitter bot could be a bunch of functions
 
-`def fetchTweets():
-def postTweet():
-def searchTweets():`
+    def fetchTweets():
+    def postTweet():
+    def searchTweets():
 
 ## E. Twitterbot Features/Ideas
 List things ideas you have below or specific features you’d like to work on.
@@ -36,18 +36,19 @@ RJ: Bot charades
 
                     
 Stuff I Need To Do/Other Issues/Next Steps
-Correctly managing API keys (Andy)
-Follow up on navigating git, IDE survey (Syed)
-Text encoding 
-Executing scripts within py shell, esp. Win
-Google Poll: Rate venue, wifi quality, other qualitative stuff
-I had issues with the wifi?
-I had issues with parking?
-Misc
-Python basics doc
-Using pip
-Executing file
-IDE specific stuff
-RJ to review initial Meetup brainstorm doc
+
+* Correctly managing API keys (Andy)
+* Follow up on navigating git, IDE survey (Syed)
+* Text encoding 
+* Executing scripts within py shell, esp. Win
+* Google Poll: Rate venue, wifi quality, other qualitative stuff
+* I had issues with the wifi?
+* I had issues with parking?
+* Misc
+* Python basics doc
+* Using pip
+* Executing file
+* IDE specific stuff
+* RJ to review initial Meetup brainstorm doc
 
 http://www.nltk.org/book/ch01.html
