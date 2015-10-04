@@ -11,10 +11,11 @@ Searching Twitter with Python
 
 ## B.  Python functions
 You can think of a function as a package with a delivery inside.  You can put any Python statement into a function. Consider the simple example below and see my comments on the side.
-    `#turtles.py
+    
+    #turtles.py
     def turtles():
         print('I like turtles')
-    turtles()`
+    turtles()
 
 ## C.  Try markov.py
 Ask Daniel for help with his text generator, linked above. This is a not-at-all trivial example. It’s fun and cool.
